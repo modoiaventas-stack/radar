@@ -1,0 +1,6 @@
+# Redirección amigable para política de privacidad y aplicación SaaS
+/privacidad    /privacidad.html    200
+/login         /app.html           200
+/login/*       /app.html           200
+/app           /app.html           200
+/app/*         /app.html           200
